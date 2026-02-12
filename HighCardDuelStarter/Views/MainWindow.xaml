@@ -83,7 +83,7 @@
             <ListBox ItemsSource="{Binding History}">
                 <ListBox.ItemTemplate>
                     <DataTemplate>
-                        <TextBlock TextWrapping="Wrap"/>
+                        <TextBlock TextWrapping="Wrap" Text="{Binding}"/>
                     </DataTemplate>
                 </ListBox.ItemTemplate>
             </ListBox>
